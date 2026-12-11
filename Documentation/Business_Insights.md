@@ -6,3 +6,4 @@
 4. Overdue percentage is 49.73%.
 5. High-risk accounts require additional monitoring.
 6. Vehicle loans contribute slightly higher loan value compared to other loan types.
+Additional insight: Repayment monitoring should focus on high-risk accounts.
